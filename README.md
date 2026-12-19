@@ -36,6 +36,23 @@ Beyond the Books is a personal website where users can discover books and their 
 
 Diary entries and added adaptations are stored in PostgreSQL. Each browser has a unique ID stored in localStorage to keep its entries separate.
 
+## Setup
+
+- run npm install in the main folder and server folder.
+- add your own token to the main .env file.
+- create a postgresql database named beyondthebooks.
+- add your database url to server/.env:
+    createdb beyondthebooks
+- backend:
+    cd server
+    npm ci
+- prisma: 
+    npx prisma migrate deploy
+    npx prisma generate
+    npx tsx index.ts
+
+    npm run dev
+- open link
 ## Credits
 
 This project uses the TMDB API and Open Library API.
