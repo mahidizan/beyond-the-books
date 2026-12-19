@@ -38,22 +38,22 @@ Diary entries and added adaptations are stored in PostgreSQL. Each browser has a
 
 ## Setup
 
-- run npm install in the main folder and server folder.
-- add your own token to the main .env file.
-- create a postgresql database named beyondthebooks.
-- add your database url to server/.env:
+- Run npm install in the main folder and server folder.
+- Add your own token to the main .env file.
+- Create a postgresql database named beyondthebooks.
+- Add your database url to server/.env:
   createdb beyondthebooks
-- backend:
+- Backend:
   cd server
   npm ci
-- prisma:
+- Prisma:
   npx prisma migrate deploy
   npx prisma generate
   npx tsx index.ts
 
   npm run dev
 
-- open link
+- Open link
 
 ## Credits
 
