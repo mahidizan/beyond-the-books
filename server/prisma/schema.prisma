@@ -1,0 +1,40 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Entry {
+  id          Int      @id @default(autoincrement())
+  browserId   String
+  pairId      String
+  bookRating  Int      @default(0)
+  movieRating Int      @default(0)
+  bookReview  String   @default("")
+  movieReview String   @default("")
+  bookStatus  String   @default("")
+  movieStatus String   @default("")
+  artworkVote String   @default("")
+  createdAt   DateTime @default(now())
+
+  @@unique([browserId, pairId])
+}
+
+model Adaptation {
+  id          String
+  browserId   String
+  title       String
+  movieTitle  String
+  author      String
+  bookYear    String
+  movieYear   String
+  genre       String
+  isbn        String
+  movieId     Int
+  description String
+
+  @@id([browserId, id])
+}
