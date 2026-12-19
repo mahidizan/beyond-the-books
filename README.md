@@ -42,17 +42,19 @@ Diary entries and added adaptations are stored in PostgreSQL. Each browser has a
 - add your own token to the main .env file.
 - create a postgresql database named beyondthebooks.
 - add your database url to server/.env:
-    createdb beyondthebooks
+  createdb beyondthebooks
 - backend:
-    cd server
-    npm ci
-- prisma: 
-    npx prisma migrate deploy
-    npx prisma generate
-    npx tsx index.ts
+  cd server
+  npm ci
+- prisma:
+  npx prisma migrate deploy
+  npx prisma generate
+  npx tsx index.ts
 
-    npm run dev
+  npm run dev
+
 - open link
+
 ## Credits
 
 This project uses the TMDB API and Open Library API.
